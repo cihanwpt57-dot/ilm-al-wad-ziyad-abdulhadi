@@ -1,0 +1,83 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "علم الوضع الدرس الأول⧸ الشيخ زياد عبد الهادي",
+  "video_id": "eEz_iwrv0V8",
+  "dauer_s": 4868,
+  "datei": "vortraege/001-vortrag.md",
+  "rohdaten": "rohdaten/001-vortrag.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "علم الوضع الدرس الثاني ⧸ الشيخ زياد عبد الهادي",
+  "video_id": "CWAiP5k999E",
+  "dauer_s": 2371,
+  "datei": "vortraege/002-vortrag.md",
+  "rohdaten": "rohdaten/002-vortrag.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "علم الوضع الدرس الثالث ⧸الشيخ زياد عبد الهادي",
+  "video_id": "VGypSBL1fdE",
+  "dauer_s": 5237,
+  "datei": "vortraege/003-vortrag.md",
+  "rohdaten": "rohdaten/003-vortrag.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "علم الوضع الدرس الرابع⧸ الشيخ زياد عبد الهادي",
+  "video_id": "W0dyNOsd4Yg",
+  "dauer_s": 404,
+  "datei": "vortraege/004-vortrag.md",
+  "rohdaten": "rohdaten/004-vortrag.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "علم الوضع  تتمة الدرس الرابع ⧸ الشيخ زياد عبد الهادي",
+  "video_id": "NOVFjtHVqP0",
+  "dauer_s": 1722,
+  "datei": "vortraege/005-vortrag.md",
+  "rohdaten": "rohdaten/005-vortrag.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "علم الوضع الدرس الخامس ⧸ الشيخ زياد عبد الهادي",
+  "video_id": "WisOsM-a1fw",
+  "dauer_s": 1722,
+  "datei": "vortraege/006-vortrag.md",
+  "rohdaten": "rohdaten/006-vortrag.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "علم الوضع الدرس السادس ⧸ الشيخ زياد عبد الهادي",
+  "video_id": "JXJ2hb5sYFk",
+  "dauer_s": 2293,
+  "datei": "vortraege/007-vortrag.md",
+  "rohdaten": "rohdaten/007-vortrag.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "علم الوضع الدرس السابع ⧸الشيخ زياد عبد الهادي",
+  "video_id": "yvg1ssqoIHs",
+  "dauer_s": 2067,
+  "datei": "vortraege/008-vortrag.md",
+  "rohdaten": "rohdaten/008-vortrag.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "علم الوضع تتمة الدرس الأخير ⧸ الشيخ زياد عبد الهادي",
+  "video_id": "TrbcvocFKUQ",
+  "dauer_s": 985,
+  "datei": "vortraege/009-vortrag.md",
+  "rohdaten": "rohdaten/009-vortrag.json",
+  "sammeldatei": "lesen/001-009.md"
+ }
+]
